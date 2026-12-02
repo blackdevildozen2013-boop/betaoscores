@@ -1,22 +1,22 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-01T01:55:22.761908Z",
+  "generatedAt": "2026-12-02T00:33:21.767154Z",
   "games": [
     {
       "id": "401873094",
       "league": "nfl",
       "name": "Carolina Panthers at Tampa Bay Buccaneers",
       "date": "2026-12-01T01:15Z",
-      "status": "12:35 - 2nd Quarter",
+      "status": "Final",
       "venue": "Raymond James Stadium",
       "home": {
         "name": "Tampa Bay Buccaneers",
-        "score": 0,
+        "score": 20,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGF09HFFQR"
       },
       "away": {
         "name": "Carolina Panthers",
-        "score": 10,
+        "score": 38,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
       },
       "periods": []
@@ -1101,6 +1101,158 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910074",
+      "league": "nba",
+      "name": "Minnesota Timberwolves at Portland Trail Blazers",
+      "date": "2026-12-02T04:00Z",
+      "status": "Tue, December 1st at 11:00 PM EST",
+      "venue": "Moda Center",
+      "home": {
+        "name": "Portland Trail Blazers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0IbSkoYVg"
+      },
+      "away": {
+        "name": "Minnesota Timberwolves",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQHSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910075",
+      "league": "nba",
+      "name": "Utah Jazz at Golden State Warriors",
+      "date": "2026-12-02T03:00Z",
+      "status": "Tue, December 1st at 10:00 PM EST",
+      "venue": "Chase Center",
+      "home": {
+        "name": "Golden State Warriors",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGBF5HFFQR"
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFlkIDBQGX10"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910073",
+      "league": "nba",
+      "name": "LA Clippers at Phoenix Suns",
+      "date": "2026-12-02T02:00Z",
+      "status": "Tue, December 1st at 9:00 PM EST",
+      "venue": "Mortgage Matchup Center",
+      "home": {
+        "name": "Phoenix Suns",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0URSkoYVg"
+      },
+      "away": {
+        "name": "LA Clippers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGD0wKSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910072",
+      "league": "nba",
+      "name": "Toronto Raptors at Houston Rockets",
+      "date": "2026-12-02T01:30Z",
+      "status": "Tue, December 1st at 8:30 PM EST",
+      "venue": "Toyota Center (Houston)",
+      "home": {
+        "name": "Houston Rockets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGC0IcSkoYVg"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGF0IbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910071",
+      "league": "nba",
+      "name": "New York Knicks at Chicago Bulls",
+      "date": "2026-12-02T01:00Z",
+      "status": "Tue, December 1st at 8:00 PM EST",
+      "venue": "United Center",
+      "home": {
+        "name": "Chicago Bulls",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUASkoYVg"
+      },
+      "away": {
+        "name": "New York Knicks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDVRHFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910070",
+      "league": "nba",
+      "name": "Atlanta Hawks at Miami Heat",
+      "date": "2026-12-02T00:30Z",
+      "status": "Tue, December 1st at 7:30 PM EST",
+      "venue": "Kaseya Center",
+      "home": {
+        "name": "Miami Heat",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQISkoYVg"
+      },
+      "away": {
+        "name": "Atlanta Hawks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAlkFSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910068",
+      "league": "nba",
+      "name": "Indiana Pacers at Cleveland Cavaliers",
+      "date": "2026-12-02T00:00Z",
+      "status": "2:01 - 1st Quarter",
+      "venue": "Rocket Arena",
+      "home": {
+        "name": "Cleveland Cavaliers",
+        "score": 26,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEEMSkoYVg"
+      },
+      "away": {
+        "name": "Indiana Pacers",
+        "score": 18,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGCkMNSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910069",
+      "league": "nba",
+      "name": "Memphis Grizzlies at Philadelphia 76ers",
+      "date": "2026-12-02T00:00Z",
+      "status": "1:41 - 1st Quarter",
+      "venue": "Xfinity Mobile Arena",
+      "home": {
+        "name": "Philadelphia 76ers",
+        "score": 24,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0UASkoYVg"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "score": 19,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkgESkoYVg"
       },
       "periods": []
     },
