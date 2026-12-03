@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-02T10:47:22.309825Z",
+  "generatedAt": "2026-12-03T05:45:06.780208Z",
   "games": [
     {
       "id": "401873108",
@@ -1367,6 +1367,215 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910084",
+      "league": "nba",
+      "name": "Minnesota Timberwolves at LA Clippers",
+      "date": "2026-12-03T03:30Z",
+      "status": "4:09 - 4th Quarter",
+      "venue": "Intuit Dome",
+      "home": {
+        "name": "LA Clippers",
+        "score": 113,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGD0wKSkoYVg"
+      },
+      "away": {
+        "name": "Minnesota Timberwolves",
+        "score": 109,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQHSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910083",
+      "league": "nba",
+      "name": "Sacramento Kings at Phoenix Suns",
+      "date": "2026-12-03T02:00Z",
+      "status": "Final",
+      "venue": "Mortgage Matchup Center",
+      "home": {
+        "name": "Phoenix Suns",
+        "score": 116,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0URSkoYVg"
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "score": 101,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEEwKSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910079",
+      "league": "nba",
+      "name": "Orlando Magic at Dallas Mavericks",
+      "date": "2026-12-03T01:00Z",
+      "status": "Final",
+      "venue": "American Airlines Center",
+      "home": {
+        "name": "Dallas Mavericks",
+        "score": 96,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0wFSkoYVg"
+      },
+      "away": {
+        "name": "Orlando Magic",
+        "score": 104,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDF8FSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910080",
+      "league": "nba",
+      "name": "New York Knicks at Milwaukee Bucks",
+      "date": "2026-12-03T01:00Z",
+      "status": "Final",
+      "venue": "Fiserv Forum",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "score": 114,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQFSkoYVg"
+      },
+      "away": {
+        "name": "New York Knicks",
+        "score": 103,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDVRHFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910081",
+      "league": "nba",
+      "name": "Los Angeles Lakers at New Orleans Pelicans",
+      "date": "2026-12-03T01:00Z",
+      "status": "Final",
+      "venue": "Smoothie King Center",
+      "home": {
+        "name": "New Orleans Pelicans",
+        "score": 123,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDUJHFFQR"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "score": 129,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGD0wFSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910082",
+      "league": "nba",
+      "name": "Brooklyn Nets at Oklahoma City Thunder",
+      "date": "2026-12-03T01:00Z",
+      "status": "Final",
+      "venue": "Paycom Center",
+      "home": {
+        "name": "Oklahoma City Thunder",
+        "score": 111,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDEYKSkoYVg"
+      },
+      "away": {
+        "name": "Brooklyn Nets",
+        "score": 119,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUYHSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910085",
+      "league": "nba",
+      "name": "Indiana Pacers at Atlanta Hawks",
+      "date": "2026-12-03T01:00Z",
+      "status": "Final",
+      "venue": "State Farm Arena",
+      "home": {
+        "name": "Atlanta Hawks",
+        "score": 119,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAlkFSkoYVg"
+      },
+      "away": {
+        "name": "Indiana Pacers",
+        "score": 127,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGCkMNSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910088",
+      "league": "nba",
+      "name": "Toronto Raptors at San Antonio Spurs",
+      "date": "2026-12-03T01:00Z",
+      "status": "Final",
+      "venue": "Frost Bank Center",
+      "home": {
+        "name": "San Antonio Spurs",
+        "score": 120,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEExHFFQR"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "score": 109,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGF0IbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910078",
+      "league": "nba",
+      "name": "Charlotte Hornets at Boston Celtics",
+      "date": "2026-12-03T00:30Z",
+      "status": "Final",
+      "venue": "TD Garden",
+      "home": {
+        "name": "Boston Celtics",
+        "score": 105,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUIaSkoYVg"
+      },
+      "away": {
+        "name": "Charlotte Hornets",
+        "score": 99,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUISkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910076",
+      "league": "nba",
+      "name": "Memphis Grizzlies at Detroit Pistons",
+      "date": "2026-12-03T00:00Z",
+      "status": "Final",
+      "venue": "Little Caesars Arena",
+      "home": {
+        "name": "Detroit Pistons",
+        "score": 97,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gdSkoYVg"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "score": 89,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkgESkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910077",
+      "league": "nba",
+      "name": "Denver Nuggets at Philadelphia 76ers",
+      "date": "2026-12-03T00:00Z",
+      "status": "Final",
+      "venue": "Xfinity Mobile Arena",
+      "home": {
+        "name": "Philadelphia 76ers",
+        "score": 119,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0UASkoYVg"
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "score": 103,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gHSkoYVg"
       },
       "periods": []
     },
