@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-03T05:45:06.780208Z",
+  "generatedAt": "2026-12-03T15:01:53.405149Z",
   "games": [
     {
       "id": "401873108",
@@ -1367,6 +1367,63 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910089",
+      "league": "nba",
+      "name": "Utah Jazz at Portland Trail Blazers",
+      "date": "2026-12-04T03:00Z",
+      "status": "Thu, December 3rd at 10:00 PM EST",
+      "venue": "Moda Center",
+      "home": {
+        "name": "Portland Trail Blazers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0IbSkoYVg"
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFlkIDBQGX10"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910087",
+      "league": "nba",
+      "name": "Cleveland Cavaliers at Chicago Bulls",
+      "date": "2026-12-04T01:00Z",
+      "status": "Thu, December 3rd at 8:00 PM EST",
+      "venue": "United Center",
+      "home": {
+        "name": "Chicago Bulls",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUASkoYVg"
+      },
+      "away": {
+        "name": "Cleveland Cavaliers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEEMSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910086",
+      "league": "nba",
+      "name": "Washington Wizards at Miami Heat",
+      "date": "2026-12-04T00:30Z",
+      "status": "Thu, December 3rd at 7:30 PM EST",
+      "venue": "Kaseya Center",
+      "home": {
+        "name": "Miami Heat",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQISkoYVg"
+      },
+      "away": {
+        "name": "Washington Wizards",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFF4BSkoYVg"
       },
       "periods": []
     },
