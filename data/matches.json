@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-03T15:01:53.405149Z",
+  "generatedAt": "2026-12-04T06:27:19.321293Z",
   "games": [
     {
       "id": "401873108",
@@ -254,16 +254,16 @@
       "league": "nfl",
       "name": "Kansas City Chiefs at Los Angeles Rams",
       "date": "2026-12-04T01:15Z",
-      "status": "Thu, December 3rd at 8:15 PM EST",
+      "status": "Final",
       "venue": "SoFi Stadium",
       "home": {
         "name": "Los Angeles Rams",
-        "score": 0,
+        "score": 10,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGD0wbSkoYVg"
       },
       "away": {
         "name": "Kansas City Chiefs",
-        "score": 0,
+        "score": 17,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGCE5HFFQR"
       },
       "periods": []
@@ -1375,16 +1375,16 @@
       "league": "nba",
       "name": "Utah Jazz at Portland Trail Blazers",
       "date": "2026-12-04T03:00Z",
-      "status": "Thu, December 3rd at 10:00 PM EST",
+      "status": "Final",
       "venue": "Moda Center",
       "home": {
         "name": "Portland Trail Blazers",
-        "score": 0,
+        "score": 118,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0IbSkoYVg"
       },
       "away": {
         "name": "Utah Jazz",
-        "score": 0,
+        "score": 109,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFlkIDBQGX10"
       },
       "periods": []
@@ -1394,16 +1394,16 @@
       "league": "nba",
       "name": "Cleveland Cavaliers at Chicago Bulls",
       "date": "2026-12-04T01:00Z",
-      "status": "Thu, December 3rd at 8:00 PM EST",
+      "status": "Final",
       "venue": "United Center",
       "home": {
         "name": "Chicago Bulls",
-        "score": 0,
+        "score": 104,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUASkoYVg"
       },
       "away": {
         "name": "Cleveland Cavaliers",
-        "score": 0,
+        "score": 116,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEEMSkoYVg"
       },
       "periods": []
@@ -1413,16 +1413,16 @@
       "league": "nba",
       "name": "Washington Wizards at Miami Heat",
       "date": "2026-12-04T00:30Z",
-      "status": "Thu, December 3rd at 7:30 PM EST",
+      "status": "Final",
       "venue": "Kaseya Center",
       "home": {
         "name": "Miami Heat",
-        "score": 0,
+        "score": 125,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQISkoYVg"
       },
       "away": {
         "name": "Washington Wizards",
-        "score": 0,
+        "score": 121,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFF4BSkoYVg"
       },
       "periods": []
