@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-04T20:45:18.603580Z",
+  "generatedAt": "2026-12-05T14:47:04.393318Z",
   "games": [
     {
       "id": "401873108",
@@ -1367,6 +1367,44 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401909453",
+      "league": "nba",
+      "name": "Memphis Grizzlies at Portland Trail Blazers",
+      "date": "2026-12-06T03:00Z",
+      "status": "Sat, December 5th at 10:00 PM EST",
+      "venue": "Moda Center",
+      "home": {
+        "name": "Portland Trail Blazers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0IbSkoYVg"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkgESkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401909452",
+      "league": "nba",
+      "name": "Boston Celtics at Detroit Pistons",
+      "date": "2026-12-06T00:30Z",
+      "status": "Sat, December 5th at 7:30 PM EST",
+      "venue": "Little Caesars Arena",
+      "home": {
+        "name": "Detroit Pistons",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gdSkoYVg"
+      },
+      "away": {
+        "name": "Boston Celtics",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUIaSkoYVg"
       },
       "periods": []
     },
