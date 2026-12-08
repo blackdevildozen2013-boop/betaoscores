@@ -1,22 +1,22 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-07T17:41:18.136191Z",
+  "generatedAt": "2026-12-08T02:23:28.154527Z",
   "games": [
     {
       "id": "401873108",
       "league": "nfl",
       "name": "Dallas Cowboys at Seattle Seahawks",
       "date": "2026-12-08T01:15Z",
-      "status": "Mon, December 7th at 8:15 PM EST",
+      "status": "4:09 - 2nd Quarter",
       "venue": "Lumen Field",
       "home": {
         "name": "Seattle Seahawks",
-        "score": 0,
+        "score": 27,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGEEgISkoYVg"
       },
       "away": {
         "name": "Dallas Cowboys",
-        "score": 0,
+        "score": 10,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGB0wFSkoYVg"
       },
       "periods": []
@@ -1375,16 +1375,16 @@
       "league": "nba",
       "name": "Brooklyn Nets at Chicago Bulls",
       "date": "2026-12-08T01:00Z",
-      "status": "Mon, December 7th at 8:00 PM EST",
+      "status": "10:40 - 3rd Quarter",
       "venue": "United Center",
       "home": {
         "name": "Chicago Bulls",
-        "score": 0,
+        "score": 55,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUASkoYVg"
       },
       "away": {
         "name": "Brooklyn Nets",
-        "score": 0,
+        "score": 68,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUYHSkoYVg"
       },
       "periods": []
@@ -1394,16 +1394,16 @@
       "league": "nba",
       "name": "Golden State Warriors at New Orleans Pelicans",
       "date": "2026-12-08T01:00Z",
-      "status": "Mon, December 7th at 8:00 PM EST",
+      "status": "Halftime",
       "venue": "Smoothie King Center",
       "home": {
         "name": "New Orleans Pelicans",
-        "score": 0,
+        "score": 54,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDUJHFFQR"
       },
       "away": {
         "name": "Golden State Warriors",
-        "score": 0,
+        "score": 56,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGBF5HFFQR"
       },
       "periods": []
@@ -1413,16 +1413,16 @@
       "league": "nba",
       "name": "Charlotte Hornets at Toronto Raptors",
       "date": "2026-12-08T00:30Z",
-      "status": "Mon, December 7th at 7:30 PM EST",
+      "status": "2:24 - 3rd Quarter",
       "venue": "Scotiabank Arena",
       "home": {
         "name": "Toronto Raptors",
-        "score": 0,
+        "score": 78,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGF0IbSkoYVg"
       },
       "away": {
         "name": "Charlotte Hornets",
-        "score": 0,
+        "score": 74,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUISkoYVg"
       },
       "periods": []
@@ -1432,16 +1432,16 @@
       "league": "nba",
       "name": "Miami Heat at Indiana Pacers",
       "date": "2026-12-08T00:00Z",
-      "status": "Mon, December 7th at 7:00 PM EST",
+      "status": "2:47 - 4th Quarter",
       "venue": "Gainbridge Fieldhouse",
       "home": {
         "name": "Indiana Pacers",
-        "score": 0,
+        "score": 134,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGCkMNSkoYVg"
       },
       "away": {
         "name": "Miami Heat",
-        "score": 0,
+        "score": 106,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQISkoYVg"
       },
       "periods": []
