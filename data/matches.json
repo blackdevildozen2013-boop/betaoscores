@@ -1,17 +1,17 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-08T02:23:28.154527Z",
+  "generatedAt": "2026-12-08T17:18:24.247615Z",
   "games": [
     {
       "id": "401873108",
       "league": "nfl",
       "name": "Dallas Cowboys at Seattle Seahawks",
       "date": "2026-12-08T01:15Z",
-      "status": "4:09 - 2nd Quarter",
+      "status": "Final",
       "venue": "Lumen Field",
       "home": {
         "name": "Seattle Seahawks",
-        "score": 27,
+        "score": 36,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGEEgISkoYVg"
       },
       "away": {
@@ -1367,6 +1367,44 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937080",
+      "league": "nba",
+      "name": "San Antonio Spurs at Memphis Grizzlies",
+      "date": "2026-12-09T02:30Z",
+      "status": "Tue, December 8th at 9:30 PM EST",
+      "venue": "FedExForum",
+      "home": {
+        "name": "Memphis Grizzlies",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkgESkoYVg"
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEExHFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937079",
+      "league": "nba",
+      "name": "Boston Celtics at Atlanta Hawks",
+      "date": "2026-12-09T00:00Z",
+      "status": "Tue, December 8th at 7:00 PM EST",
+      "venue": "State Farm Arena",
+      "home": {
+        "name": "Atlanta Hawks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAlkFSkoYVg"
+      },
+      "away": {
+        "name": "Boston Celtics",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUIaSkoYVg"
       },
       "periods": []
     },
