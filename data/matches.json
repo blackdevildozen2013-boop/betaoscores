@@ -1,7 +1,292 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-08T23:30:19.692261Z",
+  "generatedAt": "2026-12-09T19:31:35.394309Z",
   "games": [
+    {
+      "id": "401873123",
+      "league": "nfl",
+      "name": "Pittsburgh Steelers at Jacksonville Jaguars",
+      "date": "2026-12-15T01:15Z",
+      "status": "Mon, December 14th at 8:15 PM EST",
+      "venue": "EverBank Stadium",
+      "home": {
+        "name": "Jacksonville Jaguars",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGCUwRSkoYVg"
+      },
+      "away": {
+        "name": "Pittsburgh Steelers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGE0QdSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873122",
+      "league": "nfl",
+      "name": "Buffalo Bills at Green Bay Packers",
+      "date": "2026-12-14T01:20Z",
+      "status": "Sun, December 13th at 8:20 PM EST",
+      "venue": "Lambeau Field",
+      "home": {
+        "name": "Green Bay Packers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGBE9HFFQR"
+      },
+      "away": {
+        "name": "Buffalo Bills",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAVgPSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873120",
+      "league": "nfl",
+      "name": "Los Angeles Rams at San Francisco 49ers",
+      "date": "2026-12-13T21:25Z",
+      "status": "Sun, December 13th at 4:25 PM EST",
+      "venue": "Levi's Stadium",
+      "home": {
+        "name": "San Francisco 49ers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGEEtHFFQR"
+      },
+      "away": {
+        "name": "Los Angeles Rams",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGD0wbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873121",
+      "league": "nfl",
+      "name": "New York Giants at Seattle Seahawks",
+      "date": "2026-12-13T21:25Z",
+      "status": "Sun, December 13th at 4:25 PM EST",
+      "venue": "Lumen Field",
+      "home": {
+        "name": "Seattle Seahawks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGEEgISkoYVg"
+      },
+      "away": {
+        "name": "New York Giants",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGDVQOSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873118",
+      "league": "nfl",
+      "name": "Los Angeles Chargers at Las Vegas Raiders",
+      "date": "2026-12-13T21:05Z",
+      "status": "Sun, December 13th at 4:05 PM EST",
+      "venue": "Allegiant Stadium",
+      "home": {
+        "name": "Las Vegas Raiders",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGD1tHFFQR"
+      },
+      "away": {
+        "name": "Los Angeles Chargers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGD0wKSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873119",
+      "league": "nfl",
+      "name": "Kansas City Chiefs at Cincinnati Bengals",
+      "date": "2026-12-13T18:00Z",
+      "status": "Sun, December 13th at 1:00 PM EST",
+      "venue": "Paycor Stadium",
+      "home": {
+        "name": "Cincinnati Bengals",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEQHSkoYVg"
+      },
+      "away": {
+        "name": "Kansas City Chiefs",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGCE5HFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873110",
+      "league": "nfl",
+      "name": "Atlanta Falcons at Cleveland Browns",
+      "date": "2026-12-13T18:00Z",
+      "status": "Sun, December 13th at 1:00 PM EST",
+      "venue": "Huntington Bank Field",
+      "home": {
+        "name": "Cleveland Browns",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEEMSkoYVg"
+      },
+      "away": {
+        "name": "Atlanta Falcons",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAlkFSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873117",
+      "league": "nfl",
+      "name": "Tennessee Titans at Detroit Lions",
+      "date": "2026-12-13T18:00Z",
+      "status": "Sun, December 13th at 1:00 PM EST",
+      "venue": "Ford Field",
+      "home": {
+        "name": "Detroit Lions",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGB0gdSkoYVg"
+      },
+      "away": {
+        "name": "Tennessee Titans",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGF0gHSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873111",
+      "league": "nfl",
+      "name": "Chicago Bears at Miami Dolphins",
+      "date": "2026-12-13T18:00Z",
+      "status": "Sun, December 13th at 1:00 PM EST",
+      "venue": "Hard Rock Stadium",
+      "home": {
+        "name": "Miami Dolphins",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGDkQISkoYVg"
+      },
+      "away": {
+        "name": "Chicago Bears",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEUASkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873112",
+      "league": "nfl",
+      "name": "Denver Broncos at New York Jets",
+      "date": "2026-12-13T18:00Z",
+      "status": "Sun, December 13th at 1:00 PM EST",
+      "venue": "MetLife Stadium",
+      "home": {
+        "name": "New York Jets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGDVQDSkoYVg"
+      },
+      "away": {
+        "name": "Denver Broncos",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGB0gHSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873114",
+      "league": "nfl",
+      "name": "Indianapolis Colts at Philadelphia Eagles",
+      "date": "2026-12-13T18:00Z",
+      "status": "Sun, December 13th at 1:00 PM EST",
+      "venue": "Lincoln Financial Field",
+      "home": {
+        "name": "Philadelphia Eagles",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGE0UASkoYVg"
+      },
+      "away": {
+        "name": "Indianapolis Colts",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGCkMNSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873113",
+      "league": "nfl",
+      "name": "Houston Texans at Washington Commanders",
+      "date": "2026-12-13T18:00Z",
+      "status": "Sun, December 13th at 1:00 PM EST",
+      "venue": "Northwest Stadium",
+      "home": {
+        "name": "Washington Commanders",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGFF4BSkoYVg"
+      },
+      "away": {
+        "name": "Houston Texans",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGC0IcSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873115",
+      "league": "nfl",
+      "name": "New Orleans Saints at Carolina Panthers",
+      "date": "2026-12-13T18:00Z",
+      "status": "Sun, December 13th at 1:00 PM EST",
+      "venue": "Bank of America Stadium",
+      "home": {
+        "name": "Carolina Panthers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "away": {
+        "name": "New Orleans Saints",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGDUJHFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873116",
+      "league": "nfl",
+      "name": "Tampa Bay Buccaneers at Baltimore Ravens",
+      "date": "2026-12-13T18:00Z",
+      "status": "Sun, December 13th at 1:00 PM EST",
+      "venue": "M&T Bank Stadium",
+      "home": {
+        "name": "Baltimore Ravens",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAUwFSkoYVg"
+      },
+      "away": {
+        "name": "Tampa Bay Buccaneers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGF09HFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401873109",
+      "league": "nfl",
+      "name": "Minnesota Vikings at New England Patriots",
+      "date": "2026-12-11T01:15Z",
+      "status": "Thu, December 10th at 8:15 PM EST",
+      "venue": "Gillette Stadium",
+      "home": {
+        "name": "New England Patriots",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGDUhHFFQR"
+      },
+      "away": {
+        "name": "Minnesota Vikings",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGDkQHSkoYVg"
+      },
+      "periods": []
+    },
     {
       "id": "401873108",
       "league": "nfl",
@@ -1367,6 +1652,253 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937117",
+      "league": "nba",
+      "name": "Houston Rockets at LA Clippers",
+      "date": "2026-12-11T03:30Z",
+      "status": "Thu, December 10th at 10:30 PM EST",
+      "venue": "Intuit Dome",
+      "home": {
+        "name": "LA Clippers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGD0wKSkoYVg"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGC0IcSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937114",
+      "league": "nba",
+      "name": "Denver Nuggets at Golden State Warriors",
+      "date": "2026-12-11T03:00Z",
+      "status": "Thu, December 10th at 10:00 PM EST",
+      "venue": "Chase Center",
+      "home": {
+        "name": "Golden State Warriors",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGBF5HFFQR"
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gHSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937115",
+      "league": "nba",
+      "name": "Utah Jazz at Los Angeles Lakers",
+      "date": "2026-12-11T03:00Z",
+      "status": "Thu, December 10th at 10:00 PM EST",
+      "venue": "crypto.com Arena",
+      "home": {
+        "name": "Los Angeles Lakers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGD0wFSkoYVg"
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFlkIDBQGX10"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937116",
+      "league": "nba",
+      "name": "Minnesota Timberwolves at Sacramento Kings",
+      "date": "2026-12-11T03:00Z",
+      "status": "Thu, December 10th at 10:00 PM EST",
+      "venue": "Golden 1 Center",
+      "home": {
+        "name": "Sacramento Kings",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEEwKSkoYVg"
+      },
+      "away": {
+        "name": "Minnesota Timberwolves",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQHSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937113",
+      "league": "nba",
+      "name": "Oklahoma City Thunder at Phoenix Suns",
+      "date": "2026-12-11T02:00Z",
+      "status": "Thu, December 10th at 9:00 PM EST",
+      "venue": "Mortgage Matchup Center",
+      "home": {
+        "name": "Phoenix Suns",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0URSkoYVg"
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDEYKSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937112",
+      "league": "nba",
+      "name": "Toronto Raptors at Milwaukee Bucks",
+      "date": "2026-12-11T01:00Z",
+      "status": "Thu, December 10th at 8:00 PM EST",
+      "venue": "Fiserv Forum",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQFSkoYVg"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGF0IbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401938765",
+      "league": "nba",
+      "name": "Portland Trail Blazers at Dallas Mavericks",
+      "date": "2026-12-11T01:00Z",
+      "status": "Thu, December 10th at 8:00 PM EST",
+      "venue": "American Airlines Center",
+      "home": {
+        "name": "Dallas Mavericks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0wFSkoYVg"
+      },
+      "away": {
+        "name": "Portland Trail Blazers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0IbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937110",
+      "league": "nba",
+      "name": "New Orleans Pelicans at Brooklyn Nets",
+      "date": "2026-12-11T00:30Z",
+      "status": "Thu, December 10th at 7:30 PM EST",
+      "venue": "Barclays Center",
+      "home": {
+        "name": "Brooklyn Nets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUYHSkoYVg"
+      },
+      "away": {
+        "name": "New Orleans Pelicans",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDUJHFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937111",
+      "league": "nba",
+      "name": "Cleveland Cavaliers at Miami Heat",
+      "date": "2026-12-11T00:30Z",
+      "status": "Thu, December 10th at 7:30 PM EST",
+      "venue": "Kaseya Center",
+      "home": {
+        "name": "Miami Heat",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQISkoYVg"
+      },
+      "away": {
+        "name": "Cleveland Cavaliers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEEMSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937107",
+      "league": "nba",
+      "name": "New York Knicks at Charlotte Hornets",
+      "date": "2026-12-11T00:00Z",
+      "status": "Thu, December 10th at 7:00 PM EST",
+      "venue": "Spectrum Center",
+      "home": {
+        "name": "Charlotte Hornets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUISkoYVg"
+      },
+      "away": {
+        "name": "New York Knicks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDVRHFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937108",
+      "league": "nba",
+      "name": "Chicago Bulls at Orlando Magic",
+      "date": "2026-12-11T00:00Z",
+      "status": "Thu, December 10th at 7:00 PM EST",
+      "venue": "Kia Center",
+      "home": {
+        "name": "Orlando Magic",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDF8FSkoYVg"
+      },
+      "away": {
+        "name": "Chicago Bulls",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUASkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401937109",
+      "league": "nba",
+      "name": "Indiana Pacers at Washington Wizards",
+      "date": "2026-12-11T00:00Z",
+      "status": "Thu, December 10th at 7:00 PM EST",
+      "venue": "Capital One Arena",
+      "home": {
+        "name": "Washington Wizards",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFF4BSkoYVg"
+      },
+      "away": {
+        "name": "Indiana Pacers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGCkMNSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401938680",
+      "league": "nba",
+      "name": "Detroit Pistons at Philadelphia 76ers",
+      "date": "2026-12-11T00:00Z",
+      "status": "Thu, December 10th at 7:00 PM EST",
+      "venue": "Xfinity Mobile Arena",
+      "home": {
+        "name": "Philadelphia 76ers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0UASkoYVg"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gdSkoYVg"
       },
       "periods": []
     },
