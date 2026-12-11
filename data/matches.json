@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-10T21:30:07.490903Z",
+  "generatedAt": "2026-12-11T05:49:44.964040Z",
   "games": [
     {
       "id": "401873123",
@@ -273,16 +273,16 @@
       "league": "nfl",
       "name": "Minnesota Vikings at New England Patriots",
       "date": "2026-12-11T01:15Z",
-      "status": "Thu, December 10th at 8:15 PM EST",
+      "status": "Final",
       "venue": "Gillette Stadium",
       "home": {
         "name": "New England Patriots",
-        "score": 0,
+        "score": 9,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGDUhHFFQR"
       },
       "away": {
         "name": "Minnesota Vikings",
-        "score": 0,
+        "score": 10,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGDkQHSkoYVg"
       },
       "periods": []
@@ -1660,16 +1660,16 @@
       "league": "nba",
       "name": "Houston Rockets at LA Clippers",
       "date": "2026-12-11T03:30Z",
-      "status": "Thu, December 10th at 10:30 PM EST",
+      "status": "4:03 - 4th Quarter",
       "venue": "Intuit Dome",
       "home": {
         "name": "LA Clippers",
-        "score": 0,
+        "score": 101,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGD0wKSkoYVg"
       },
       "away": {
         "name": "Houston Rockets",
-        "score": 0,
+        "score": 116,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGC0IcSkoYVg"
       },
       "periods": []
@@ -1679,16 +1679,16 @@
       "league": "nba",
       "name": "Denver Nuggets at Golden State Warriors",
       "date": "2026-12-11T03:00Z",
-      "status": "Thu, December 10th at 10:00 PM EST",
+      "status": "Final",
       "venue": "Chase Center",
       "home": {
         "name": "Golden State Warriors",
-        "score": 0,
+        "score": 142,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGBF5HFFQR"
       },
       "away": {
         "name": "Denver Nuggets",
-        "score": 0,
+        "score": 117,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gHSkoYVg"
       },
       "periods": []
@@ -1698,16 +1698,16 @@
       "league": "nba",
       "name": "Utah Jazz at Los Angeles Lakers",
       "date": "2026-12-11T03:00Z",
-      "status": "Thu, December 10th at 10:00 PM EST",
+      "status": "Final",
       "venue": "crypto.com Arena",
       "home": {
         "name": "Los Angeles Lakers",
-        "score": 0,
+        "score": 119,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGD0wFSkoYVg"
       },
       "away": {
         "name": "Utah Jazz",
-        "score": 0,
+        "score": 120,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFlkIDBQGX10"
       },
       "periods": []
@@ -1717,16 +1717,16 @@
       "league": "nba",
       "name": "Minnesota Timberwolves at Sacramento Kings",
       "date": "2026-12-11T03:00Z",
-      "status": "Thu, December 10th at 10:00 PM EST",
+      "status": "Final",
       "venue": "Golden 1 Center",
       "home": {
         "name": "Sacramento Kings",
-        "score": 0,
+        "score": 109,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEEwKSkoYVg"
       },
       "away": {
         "name": "Minnesota Timberwolves",
-        "score": 0,
+        "score": 106,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQHSkoYVg"
       },
       "periods": []
@@ -1736,16 +1736,16 @@
       "league": "nba",
       "name": "Oklahoma City Thunder at Phoenix Suns",
       "date": "2026-12-11T02:00Z",
-      "status": "Thu, December 10th at 9:00 PM EST",
+      "status": "Final",
       "venue": "Mortgage Matchup Center",
       "home": {
         "name": "Phoenix Suns",
-        "score": 0,
+        "score": 104,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0URSkoYVg"
       },
       "away": {
         "name": "Oklahoma City Thunder",
-        "score": 0,
+        "score": 123,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDEYKSkoYVg"
       },
       "periods": []
@@ -1755,16 +1755,16 @@
       "league": "nba",
       "name": "Toronto Raptors at Milwaukee Bucks",
       "date": "2026-12-11T01:00Z",
-      "status": "Thu, December 10th at 8:00 PM EST",
+      "status": "Final",
       "venue": "Fiserv Forum",
       "home": {
         "name": "Milwaukee Bucks",
-        "score": 0,
+        "score": 119,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQFSkoYVg"
       },
       "away": {
         "name": "Toronto Raptors",
-        "score": 0,
+        "score": 130,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGF0IbSkoYVg"
       },
       "periods": []
@@ -1774,16 +1774,16 @@
       "league": "nba",
       "name": "Portland Trail Blazers at Dallas Mavericks",
       "date": "2026-12-11T01:00Z",
-      "status": "Thu, December 10th at 8:00 PM EST",
+      "status": "Final",
       "venue": "American Airlines Center",
       "home": {
         "name": "Dallas Mavericks",
-        "score": 0,
+        "score": 129,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0wFSkoYVg"
       },
       "away": {
         "name": "Portland Trail Blazers",
-        "score": 0,
+        "score": 95,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0IbSkoYVg"
       },
       "periods": []
@@ -1793,16 +1793,16 @@
       "league": "nba",
       "name": "New Orleans Pelicans at Brooklyn Nets",
       "date": "2026-12-11T00:30Z",
-      "status": "Thu, December 10th at 7:30 PM EST",
+      "status": "Final/OT",
       "venue": "Barclays Center",
       "home": {
         "name": "Brooklyn Nets",
-        "score": 0,
+        "score": 121,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUYHSkoYVg"
       },
       "away": {
         "name": "New Orleans Pelicans",
-        "score": 0,
+        "score": 116,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDUJHFFQR"
       },
       "periods": []
@@ -1812,16 +1812,16 @@
       "league": "nba",
       "name": "Cleveland Cavaliers at Miami Heat",
       "date": "2026-12-11T00:30Z",
-      "status": "Thu, December 10th at 7:30 PM EST",
+      "status": "Final",
       "venue": "Kaseya Center",
       "home": {
         "name": "Miami Heat",
-        "score": 0,
+        "score": 139,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQISkoYVg"
       },
       "away": {
         "name": "Cleveland Cavaliers",
-        "score": 0,
+        "score": 89,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEEMSkoYVg"
       },
       "periods": []
@@ -1831,16 +1831,16 @@
       "league": "nba",
       "name": "New York Knicks at Charlotte Hornets",
       "date": "2026-12-11T00:00Z",
-      "status": "Thu, December 10th at 7:00 PM EST",
+      "status": "Final",
       "venue": "Spectrum Center",
       "home": {
         "name": "Charlotte Hornets",
-        "score": 0,
+        "score": 103,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUISkoYVg"
       },
       "away": {
         "name": "New York Knicks",
-        "score": 0,
+        "score": 114,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDVRHFFQR"
       },
       "periods": []
@@ -1850,16 +1850,16 @@
       "league": "nba",
       "name": "Chicago Bulls at Orlando Magic",
       "date": "2026-12-11T00:00Z",
-      "status": "Thu, December 10th at 7:00 PM EST",
+      "status": "Final",
       "venue": "Kia Center",
       "home": {
         "name": "Orlando Magic",
-        "score": 0,
+        "score": 101,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDF8FSkoYVg"
       },
       "away": {
         "name": "Chicago Bulls",
-        "score": 0,
+        "score": 106,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUASkoYVg"
       },
       "periods": []
@@ -1869,16 +1869,16 @@
       "league": "nba",
       "name": "Indiana Pacers at Washington Wizards",
       "date": "2026-12-11T00:00Z",
-      "status": "Thu, December 10th at 7:00 PM EST",
+      "status": "Final",
       "venue": "Capital One Arena",
       "home": {
         "name": "Washington Wizards",
-        "score": 0,
+        "score": 106,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFF4BSkoYVg"
       },
       "away": {
         "name": "Indiana Pacers",
-        "score": 0,
+        "score": 105,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGCkMNSkoYVg"
       },
       "periods": []
@@ -1888,16 +1888,16 @@
       "league": "nba",
       "name": "Detroit Pistons at Philadelphia 76ers",
       "date": "2026-12-11T00:00Z",
-      "status": "Thu, December 10th at 7:00 PM EST",
+      "status": "Final",
       "venue": "Xfinity Mobile Arena",
       "home": {
         "name": "Philadelphia 76ers",
-        "score": 0,
+        "score": 93,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0UASkoYVg"
       },
       "away": {
         "name": "Detroit Pistons",
-        "score": 0,
+        "score": 110,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gdSkoYVg"
       },
       "periods": []
