@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-11T05:49:44.964040Z",
+  "generatedAt": "2026-12-11T22:31:57.001406Z",
   "games": [
     {
       "id": "401873123",
@@ -1652,6 +1652,25 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401909456",
+      "league": "nba",
+      "name": "San Antonio Spurs at Boston Celtics",
+      "date": "2026-12-12T01:00Z",
+      "status": "Fri, December 11th at 8:00 PM EST",
+      "venue": "Hinkle Fieldhouse",
+      "home": {
+        "name": "Boston Celtics",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUIaSkoYVg"
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEExHFFQR"
       },
       "periods": []
     },
