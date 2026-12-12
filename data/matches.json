@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-11T22:31:57.001406Z",
+  "generatedAt": "2026-12-12T05:50:16.064362Z",
   "games": [
     {
       "id": "401873123",
@@ -1660,16 +1660,16 @@
       "league": "nba",
       "name": "San Antonio Spurs at Boston Celtics",
       "date": "2026-12-12T01:00Z",
-      "status": "Fri, December 11th at 8:00 PM EST",
+      "status": "Final",
       "venue": "Hinkle Fieldhouse",
       "home": {
         "name": "Boston Celtics",
-        "score": 0,
+        "score": 94,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUIaSkoYVg"
       },
       "away": {
         "name": "San Antonio Spurs",
-        "score": 0,
+        "score": 84,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEExHFFQR"
       },
       "periods": []
