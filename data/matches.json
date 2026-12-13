@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-12T21:08:48.512717Z",
+  "generatedAt": "2026-12-13T04:20:42.507951Z",
   "games": [
     {
       "id": "401873123",
@@ -1660,16 +1660,16 @@
       "league": "nba",
       "name": "Atlanta Hawks at Portland Trail Blazers",
       "date": "2026-12-13T03:00Z",
-      "status": "Sat, December 12th at 10:00 PM EST",
+      "status": "Halftime",
       "venue": "Moda Center",
       "home": {
         "name": "Portland Trail Blazers",
-        "score": 0,
+        "score": 61,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0IbSkoYVg"
       },
       "away": {
         "name": "Atlanta Hawks",
-        "score": 0,
+        "score": 62,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAlkFSkoYVg"
       },
       "periods": []
@@ -1679,16 +1679,16 @@
       "league": "nba",
       "name": "Denver Nuggets at Utah Jazz",
       "date": "2026-12-13T02:30Z",
-      "status": "Sat, December 12th at 9:30 PM EST",
+      "status": "3:20 - 3rd Quarter",
       "venue": "Delta Center",
       "home": {
         "name": "Utah Jazz",
-        "score": 0,
+        "score": 89,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFlkIDBQGX10"
       },
       "away": {
         "name": "Denver Nuggets",
-        "score": 0,
+        "score": 96,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gHSkoYVg"
       },
       "periods": []
@@ -1698,16 +1698,16 @@
       "league": "nba",
       "name": "Minnesota Timberwolves at Phoenix Suns",
       "date": "2026-12-13T02:00Z",
-      "status": "Sat, December 12th at 9:00 PM EST",
+      "status": "4:23 - 4th Quarter",
       "venue": "Mortgage Matchup Center",
       "home": {
         "name": "Phoenix Suns",
-        "score": 0,
+        "score": 101,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0URSkoYVg"
       },
       "away": {
         "name": "Minnesota Timberwolves",
-        "score": 0,
+        "score": 125,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQHSkoYVg"
       },
       "periods": []
@@ -1717,16 +1717,16 @@
       "league": "nba",
       "name": "New York Knicks at Miami Heat",
       "date": "2026-12-13T01:30Z",
-      "status": "Sat, December 12th at 8:30 PM EST",
+      "status": "Final",
       "venue": "Kaseya Center",
       "home": {
         "name": "Miami Heat",
-        "score": 0,
+        "score": 104,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQISkoYVg"
       },
       "away": {
         "name": "New York Knicks",
-        "score": 0,
+        "score": 98,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDVRHFFQR"
       },
       "periods": []
@@ -1736,16 +1736,16 @@
       "league": "nba",
       "name": "Golden State Warriors at Cleveland Cavaliers",
       "date": "2026-12-13T01:00Z",
-      "status": "Sat, December 12th at 8:00 PM EST",
+      "status": "Final",
       "venue": "Rocket Arena",
       "home": {
         "name": "Cleveland Cavaliers",
-        "score": 0,
+        "score": 106,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEEMSkoYVg"
       },
       "away": {
         "name": "Golden State Warriors",
-        "score": 0,
+        "score": 116,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGBF5HFFQR"
       },
       "periods": []
@@ -1755,16 +1755,16 @@
       "league": "nba",
       "name": "Orlando Magic at Philadelphia 76ers",
       "date": "2026-12-13T00:30Z",
-      "status": "Sat, December 12th at 7:30 PM EST",
+      "status": "Final",
       "venue": "Xfinity Mobile Arena",
       "home": {
         "name": "Philadelphia 76ers",
-        "score": 0,
+        "score": 100,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0UASkoYVg"
       },
       "away": {
         "name": "Orlando Magic",
-        "score": 0,
+        "score": 118,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDF8FSkoYVg"
       },
       "periods": []
@@ -1774,16 +1774,16 @@
       "league": "nba",
       "name": "Charlotte Hornets at Washington Wizards",
       "date": "2026-12-13T00:00Z",
-      "status": "Sat, December 12th at 7:00 PM EST",
+      "status": "Final",
       "venue": "Capital One Arena",
       "home": {
         "name": "Washington Wizards",
-        "score": 0,
+        "score": 90,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFF4BSkoYVg"
       },
       "away": {
         "name": "Charlotte Hornets",
-        "score": 0,
+        "score": 96,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUISkoYVg"
       },
       "periods": []
@@ -1793,16 +1793,16 @@
       "league": "nba",
       "name": "Milwaukee Bucks at Memphis Grizzlies",
       "date": "2026-12-12T22:00Z",
-      "status": "Sat, December 12th at 5:00 PM EST",
+      "status": "Final",
       "venue": "FedExForum",
       "home": {
         "name": "Memphis Grizzlies",
-        "score": 0,
+        "score": 136,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkgESkoYVg"
       },
       "away": {
         "name": "Milwaukee Bucks",
-        "score": 0,
+        "score": 103,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQFSkoYVg"
       },
       "periods": []
