@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-15T10:01:51.465846Z",
+  "generatedAt": "2026-12-16T01:39:49.088892Z",
   "games": [
     {
       "id": "401873123",
@@ -1652,6 +1652,44 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910116",
+      "league": "nba",
+      "name": "Denver Nuggets at Portland Trail Blazers",
+      "date": "2026-12-16T04:00Z",
+      "status": "Tue, December 15th at 11:00 PM EST",
+      "venue": "Moda Center",
+      "home": {
+        "name": "Portland Trail Blazers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0IbSkoYVg"
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gHSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910115",
+      "league": "nba",
+      "name": "San Antonio Spurs at Cleveland Cavaliers",
+      "date": "2026-12-16T01:00Z",
+      "status": "46.7 - 1st Quarter",
+      "venue": "Rocket Arena",
+      "home": {
+        "name": "Cleveland Cavaliers",
+        "score": 29,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEEMSkoYVg"
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "score": 33,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEExHFFQR"
       },
       "periods": []
     },
