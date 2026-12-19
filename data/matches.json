@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-18T17:41:00.410080Z",
+  "generatedAt": "2026-12-19T11:07:24.740426Z",
   "games": [
     {
       "id": "401873139",
@@ -1956,6 +1956,82 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910148",
+      "league": "nba",
+      "name": "Los Angeles Lakers at Denver Nuggets",
+      "date": "2026-12-20T02:00Z",
+      "status": "Sat, December 19th at 9:00 PM EST",
+      "venue": "Ball Arena",
+      "home": {
+        "name": "Denver Nuggets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gHSkoYVg"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGD0wFSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910147",
+      "league": "nba",
+      "name": "Chicago Bulls at Dallas Mavericks",
+      "date": "2026-12-20T01:00Z",
+      "status": "Sat, December 19th at 8:00 PM EST",
+      "venue": "American Airlines Center",
+      "home": {
+        "name": "Dallas Mavericks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0wFSkoYVg"
+      },
+      "away": {
+        "name": "Chicago Bulls",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUASkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910146",
+      "league": "nba",
+      "name": "Orlando Magic at Atlanta Hawks",
+      "date": "2026-12-20T00:00Z",
+      "status": "Sat, December 19th at 7:00 PM EST",
+      "venue": "State Farm Arena",
+      "home": {
+        "name": "Atlanta Hawks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAlkFSkoYVg"
+      },
+      "away": {
+        "name": "Orlando Magic",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDF8FSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910145",
+      "league": "nba",
+      "name": "Portland Trail Blazers at Charlotte Hornets",
+      "date": "2026-12-19T23:00Z",
+      "status": "Sat, December 19th at 6:00 PM EST",
+      "venue": "Spectrum Center",
+      "home": {
+        "name": "Charlotte Hornets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEUISkoYVg"
+      },
+      "away": {
+        "name": "Portland Trail Blazers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0IbSkoYVg"
       },
       "periods": []
     },
