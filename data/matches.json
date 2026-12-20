@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-20T11:16:27.624317Z",
+  "generatedAt": "2026-12-20T17:17:16.313917Z",
   "games": [
     {
       "id": "401873139",
@@ -7679,5 +7679,8 @@
       "periods": []
     }
   ],
-  "errors": []
+  "errors": [
+    "NBA: monthly safety cap reached",
+    "MLB: monthly safety cap reached"
+  ]
 }
