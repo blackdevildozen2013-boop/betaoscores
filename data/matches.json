@@ -1,6 +1,6 @@
 {
   "configured": true,
-  "generatedAt": "2026-12-19T16:58:57.075611Z",
+  "generatedAt": "2026-12-20T11:16:27.624317Z",
   "games": [
     {
       "id": "401873139",
@@ -254,16 +254,16 @@
       "league": "nfl",
       "name": "Chicago Bears at Buffalo Bills",
       "date": "2026-12-20T01:20Z",
-      "status": "Sat, December 19th at 8:20 PM EST",
+      "status": "Final",
       "venue": "Highmark Stadium",
       "home": {
         "name": "Buffalo Bills",
-        "score": 0,
+        "score": 34,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAVgPSkoYVg"
       },
       "away": {
         "name": "Chicago Bears",
-        "score": 0,
+        "score": 28,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEUASkoYVg"
       },
       "periods": []
@@ -273,16 +273,16 @@
       "league": "nfl",
       "name": "Seattle Seahawks at Philadelphia Eagles",
       "date": "2026-12-19T22:00Z",
-      "status": "Sat, December 19th at 5:00 PM EST",
+      "status": "Final",
       "venue": "Lincoln Financial Field",
       "home": {
         "name": "Philadelphia Eagles",
-        "score": 0,
+        "score": 17,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGE0UASkoYVg"
       },
       "away": {
         "name": "Seattle Seahawks",
-        "score": 0,
+        "score": 25,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGEEgISkoYVg"
       },
       "periods": []
@@ -1956,6 +1956,196 @@
         "name": "Carolina Panthers",
         "score": 19,
         "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0HVl9AUlxGAEwbSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910158",
+      "league": "nba",
+      "name": "Indiana Pacers at LA Clippers",
+      "date": "2026-12-21T03:00Z",
+      "status": "Sun, December 20th at 10:00 PM EST",
+      "venue": "Intuit Dome",
+      "home": {
+        "name": "LA Clippers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGD0wKSkoYVg"
+      },
+      "away": {
+        "name": "Indiana Pacers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGCkMNSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910156",
+      "league": "nba",
+      "name": "Detroit Pistons at Boston Celtics",
+      "date": "2026-12-21T01:00Z",
+      "status": "Sun, December 20th at 8:00 PM EST",
+      "venue": "TD Garden",
+      "home": {
+        "name": "Boston Celtics",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUIaSkoYVg"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGB0gdSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910157",
+      "league": "nba",
+      "name": "Golden State Warriors at Milwaukee Bucks",
+      "date": "2026-12-21T01:00Z",
+      "status": "Sun, December 20th at 8:00 PM EST",
+      "venue": "Fiserv Forum",
+      "home": {
+        "name": "Milwaukee Bucks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQFSkoYVg"
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGBF5HFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910154",
+      "league": "nba",
+      "name": "Oklahoma City Thunder at Atlanta Hawks",
+      "date": "2026-12-21T00:00Z",
+      "status": "Sun, December 20th at 7:00 PM EST",
+      "venue": "State Farm Arena",
+      "home": {
+        "name": "Atlanta Hawks",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAlkFSkoYVg"
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDEYKSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910155",
+      "league": "nba",
+      "name": "San Antonio Spurs at New Orleans Pelicans",
+      "date": "2026-12-21T00:00Z",
+      "status": "Sun, December 20th at 7:00 PM EST",
+      "venue": "Smoothie King Center",
+      "home": {
+        "name": "New Orleans Pelicans",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDUJHFFQR"
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEExHFFQR"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910152",
+      "league": "nba",
+      "name": "Utah Jazz at Cleveland Cavaliers",
+      "date": "2026-12-20T23:00Z",
+      "status": "Sun, December 20th at 6:00 PM EST",
+      "venue": "Rocket Arena",
+      "home": {
+        "name": "Cleveland Cavaliers",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAEEMSkoYVg"
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFlkIDBQGX10"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910153",
+      "league": "nba",
+      "name": "Sacramento Kings at Miami Heat",
+      "date": "2026-12-20T23:00Z",
+      "status": "Sun, December 20th at 6:00 PM EST",
+      "venue": "Kaseya Center",
+      "home": {
+        "name": "Miami Heat",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkQISkoYVg"
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGEEwKSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910151",
+      "league": "nba",
+      "name": "Phoenix Suns at Memphis Grizzlies",
+      "date": "2026-12-20T21:00Z",
+      "status": "Sun, December 20th at 4:00 PM EST",
+      "venue": "FedExForum",
+      "home": {
+        "name": "Memphis Grizzlies",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGDkgESkoYVg"
+      },
+      "away": {
+        "name": "Phoenix Suns",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGE0URSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910150",
+      "league": "nba",
+      "name": "Houston Rockets at Toronto Raptors",
+      "date": "2026-12-20T20:30Z",
+      "status": "Sun, December 20th at 3:30 PM EST",
+      "venue": "Scotiabank Arena",
+      "home": {
+        "name": "Toronto Raptors",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGF0IbSkoYVg"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGC0IcSkoYVg"
+      },
+      "periods": []
+    },
+    {
+      "id": "401910149",
+      "league": "nba",
+      "name": "Washington Wizards at Brooklyn Nets",
+      "date": "2026-12-20T20:00Z",
+      "status": "Sun, December 20th at 3:00 PM EST",
+      "venue": "Barclays Center",
+      "home": {
+        "name": "Brooklyn Nets",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGAUYHSkoYVg"
+      },
+      "away": {
+        "name": "Washington Wizards",
+        "score": 0,
+        "logo": "https://realtimesportsapi.com/api/images/proxy?id=GgcVSgNPTUMITUgaFFQVVVQXBVwOHV5LRQBZD1lbBllDXR0DW19AUlxGFF4BSkoYVg"
       },
       "periods": []
     },
